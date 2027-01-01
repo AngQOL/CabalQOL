@@ -47,12 +47,11 @@ clicks, also when the game is in the background.
 
 <a id="whats-new"></a>
 <!-- cq:whats-new:start -->
-## 🆕 What's new in v1.45.5 · 2027-01-01
+## 🆕 What's new in v1.45.7 · 2027-01-01
 
-- More dependable: your code is now checked at several places, so the app keeps working when one of them is down
-- New installs start with a ready-made configuration: dungeon settings, fight times, queue and routes. If you already use the app, your own settings stay as they are
-- The website has a new address: cabalqol.angqol.workers.dev
-- Importing a configuration now also works on a PC where no dungeon steps were ever edited
+- The app looks for a new version every 15 minutes, and Settings > App shows when it last checked
+- If a check for updates fails, the app says so and tries again after 5 minutes
+- Fixed: on PCs where Cabal shows its text in another font, the app did not recognise the Option menu, the Dungeon warp box and the dungeon window, so it could not set the camera or enter
 
 <sub>Every version: [Releases](https://github.com/AngQOL/CabalQOL/releases)</sub>
 <!-- cq:whats-new:end -->
