@@ -38,7 +38,7 @@ clicks, also when the game is in the background.
 
 ### 🏆 Credits
 
-**Made by AngQOL** - [Website](https://cabalqol.vercel.app) · [Discord](https://discord.gg/rDxYnZPXE)
+**Made by AngQOL** - [Website](https://cabalqol.angqol.workers.dev) · [Discord](https://discord.gg/rDxYnZPXE)
 
 <sub>Not made by or connected to the makers of Cabal Online. Check your server's rules on macros before you use it.</sub>
 <!-- cq:about:end -->
@@ -47,21 +47,12 @@ clicks, also when the game is in the background.
 
 <a id="whats-new"></a>
 <!-- cq:whats-new:start -->
-## 🆕 What's new in v1.45.2 · 2027-01-01
+## 🆕 What's new in v1.45.5 · 2027-01-01
 
-- The first public version of CabalQOL
-- Automatic dungeon runs: the app enters, fights, loots, leaves and starts the next run. Every step and fight time can be changed
-- Dungeon queue: line up several dungeons with a number of runs each, separately for each Cabal window
-- Works in the background: the game can be hidden while you use your PC, and you watch it live in the app
-- Entry items are bought and used by the app, and it shows how many entries are left today
-- When something goes wrong in a dungeon, the app leaves and tries again instead of standing still
-- Farming where you stand or along your own route, with buffs, sorting and extracting on their own timers
-- Crafting: Chaos Cores, Divine Stones and their sets, until the fragments run out
-- Pandora: buys only the items you pick
-- Macro recorder and your own routes: play it once, then let the app repeat it
-- Before the first run: set the game to 800x600 and put dash and fade on the skill bar that shows. The fight times are a starting point, so watch the first run and change them to fit your character
-- Activate with a short code (CQ-...). The app checks it online every hour and can go up to 24 hours without internet
-- Made by AngQOL. Codes, help and news are on Discord (https://discord.gg/rDxYnZPXE) and on https://cabalqol.vercel.app
+- More dependable: your code is now checked at several places, so the app keeps working when one of them is down
+- New installs start with a ready-made configuration: dungeon settings, fight times, queue and routes. If you already use the app, your own settings stay as they are
+- The website has a new address: cabalqol.angqol.workers.dev
+- Importing a configuration now also works on a PC where no dungeon steps were ever edited
 
 <sub>Every version: [Releases](https://github.com/AngQOL/CabalQOL/releases)</sub>
 <!-- cq:whats-new:end -->
