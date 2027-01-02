@@ -47,16 +47,9 @@ clicks, also when the game is in the background.
 
 <a id="whats-new"></a>
 <!-- cq:whats-new:start -->
-## 🆕 What's new in v1.47.6 · 2027-01-02
+## 🆕 What's new in v1.47.7 · 2027-01-02
 
-- New dungeon: Mirage Island. Pick MI Auto under Dungeons: it buys and uses the Drifting Bottle, does the quest, all bosses and boxes, and leaves. Needs 800x600, and dash and fade on the skill bar
-- The app looks for a new version every 15 minutes, and Settings > App shows when it last checked
-- If a check for updates fails, the app says so and tries again after 5 minutes
-- Fixed: on PCs where Cabal shows its text in another font, the app did not recognise the Option menu, the Dungeon warp box and the dungeon window, so it could not set the camera or enter
-- Devil's Tower: the faster run of the last versions could get stuck in the second room. It goes its earlier, steady way again
-- New: Scheduler on the Home page. Every day at the time you choose, the app opens Cabal and logs in if it is closed, then starts the queue. It is on from the start, at five minutes after the server's new day, and only does something when your queue is on and has dungeons. Switch it off or change the time on Home
-- The app now needs internet at every start to check your code. A short break while it is open is no problem; after about half an hour it closes
-- Only CQ- codes work from this version on. If you still have a long code, ask AngQOL for a CQ- code before you update
+- Fixed: in 1.47.6 Mirage Island went the wrong way in the first room and left the dungeon. It moves again the way it did before
 
 <sub>Every version: [Releases](https://github.com/AngQOL/CabalQOL/releases)</sub>
 <!-- cq:whats-new:end -->
